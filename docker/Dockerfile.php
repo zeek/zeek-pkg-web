@@ -11,12 +11,12 @@ RUN apt-get update -y \
     libicu-dev=76.1-4 \
     libzip-dev=1.11.3-2 \
     procps=2:4.0.4-9 \
-    python3-git=3.1.44-1 \
+    python3-git=3.1.44-1+deb13u1 \
     python3-pip=25.1.1+dfsg-1 \
     python3-semantic-version=2.10.0-3 \
     python3-setuptools=78.1.1-0.1 \
     unzip=6.0-29+deb13u1 \
-    vim=2:9.1.1230-2 \
+    vim=2:9.1.1230-2+deb13u2 \
  && apt-get clean \
  && rm -rf /var/lib/apt/lists/* \
  # The source packages for these extensions come with the php docker image
